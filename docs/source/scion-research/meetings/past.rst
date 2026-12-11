@@ -364,14 +364,14 @@ We keep an archive of past SCION research meetings:
       - Yi-Min Lin (ETH Zurich)
       -
     * - 10.11.2026
-      - `PDF <https://drive.google.com/file/d/1iJHlTyXibetXK6Knuhj3VautcJtWyS4p/view>`__
       - `MP4 <https://drive.google.com/file/d/1YizMt6WgH_auJfQeRuYZ0Q10inBEeD29/view>`__
+      - `PDF <https://drive.google.com/file/d/1iJHlTyXibetXK6Knuhj3VautcJtWyS4p/view>`__
       - Debuglet in action: programmable network experiments for the research community
       - Theodor Mattli (University of Zurich)
       -
     * - 20.11.2026
-      - `PDF <https://drive.google.com/file/d/1S8Sst1UYRL1iIKhSDZjcAUCwHWmJO0Ll/view>`__
       - `MP4 <https://drive.google.com/file/d/1bsdbcb6I48694Bbn2YfDbZHlH6n3dpc8/view>`__
+      - `PDF <https://drive.google.com/file/d/1S8Sst1UYRL1iIKhSDZjcAUCwHWmJO0Ll/view>`__
       - Scitra-TUN Gateway
       - Lars Christian Schulz (OVGU Magdeburg)
       - `more information <https://scitra.io>`__
