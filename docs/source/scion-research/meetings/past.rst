@@ -351,7 +351,7 @@ We keep an archive of past SCION research meetings:
       - Quantum-proofing SCION
       - Marco Pioppini (ETH Zurich)
       -
-    * - 9.10.2026
+    * - 09.10.2026
       - `MP4 <https://drive.google.com/file/d/1oKsZuhY5GyDOk90ExAtz0-yewLphxA16/view>`__
       - `PDF <https://drive.google.com/file/d/1DLKPEvKwko5sa1cEAraKKQk2fiLZiYzX/view>`__
       - Improving SCION MP-QUIC with Bandwidth Reservations
@@ -375,9 +375,21 @@ We keep an archive of past SCION research meetings:
       - Scitra-TUN Gateway
       - Lars Christian Schulz (OVGU Magdeburg)
       - `more information <https://scitra.io>`__
+    * - 24.11.2026
+      - 
+      - 
+      - New SCION tutorial
+      - Tony John (OVGU Magdeburg)
+      - 
+    * - 07.12.2026
+      - 
+      - 
+      - A Drop-In SCION Stack in Rust, Built with Coding Agents
+      - Tony John (OVGU Magdeburg)
+      -
     * - 11.12.2026
       - `MP4 <https://drive.google.com/file/d/19zkShMosncH4yuQ00jzG3dMuhnFNveAH/view>`__
       - `PDF <https://drive.google.com/file/d/1sKS7PD8cmoUMfaKdDqOa9AR6GHV0ZqvM/view>`__
       - SyRuP: A Multipath Routing Protocol for the Path-Aware Network Architecture
       - Teresa Nogueira (Universidade de Lisboa)
-      -
+      - `Thesis <https://drive.google.com/open?id=1Dd0JO8J1QKTCb6dfLGAZXTEUqtBra1Sz&usp=drive_fs>`__
