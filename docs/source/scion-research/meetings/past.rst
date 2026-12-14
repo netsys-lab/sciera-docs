@@ -375,7 +375,7 @@ We keep an archive of past SCION research meetings:
       - Scitra-TUN Gateway
       - Lars Christian Schulz (OVGU Magdeburg)
       - `more information <https://scitra.io>`__
-    * - .2026
+    * - 11.12.2026
       - `MP4 <https://drive.google.com/file/d/19zkShMosncH4yuQ00jzG3dMuhnFNveAH/view>`__
       - `PDF <https://drive.google.com/file/d/1sKS7PD8cmoUMfaKdDqOa9AR6GHV0ZqvM/view>`__
       - SyRuP: A Multipath Routing Protocol for the Path-Aware Network Architecture
